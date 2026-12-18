@@ -12,33 +12,35 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Ranita =====
-[1]Ranita      |08:05:52 | 17-12-2026| login OK @ranitasilviana | score=4560 rank=1097
-[1]Ranita      |08:05:52 | 17-12-2026| serverTime=2026-12-17T08:05:52.000Z local=2026-12-17T08:05:52.689Z
+[1]Ranita      |07:48:16 | 18-12-2026| login OK @ranitasilviana | score=4570 rank=1087
+[1]Ranita      |07:48:16 | 18-12-2026| serverTime=2026-12-18T07:48:16.000Z local=2026-12-18T07:48:16.804Z
 --> [1]Ranita menjalankan: Claim Daily
-[1]Ranita      |08:05:54 | 17-12-2026| daily: OK +10 poin score=4570
---> [1]Ranita menjalankan: Auto All Tasks (0 pending)
-[1]Ranita      |08:05:54 | 17-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Ranita      |07:48:18 | 18-12-2026| daily: OK +10 poin score=4580
+--> [1]Ranita menjalankan: Auto All Tasks (1 pending)
+[1]Ranita      |07:48:19 | 18-12-2026| [1/1] fc08983b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"fc08983b-d54a-401f-badd-f6d577c6f32f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213375183920842 | proof=https://x.com/ranitasilviana/status/2133831301670914706
+[1]Ranita      |07:48:19 | 18-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Ranita      |07:48:20 | 18-12-2026| [1/1] fc08983b (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"fc08983b-d54a-401f-badd-f6d577c6f32f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2133751839208423 | proof=https://x.com/ranitasilviana/status/2133831332351620132
 --> [1]Ranita menjalankan: Watch Anime
-[1]Ranita      |08:05:54 | 17-12-2026| watch: semua video sudah completed
+[1]Ranita      |07:48:21 | 18-12-2026| watch: semua video sudah completed
 --> [1]Ranita menjalankan: Read Article
-[1]Ranita      |08:05:56 | 17-12-2026| news: 38/38 artikel selesai dibaca
-[1]Ranita      |08:05:56 | 17-12-2026| mint eligibility: {"userId":"1709541118529216512","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Ranita      |08:05:56 | 17-12-2026| news: semua artikel sudah dibaca
+[1]Ranita      |07:48:21 | 18-12-2026| news: 38/38 artikel selesai dibaca
+[1]Ranita      |07:48:22 | 18-12-2026| mint eligibility: {"userId":"1709541118529216512","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Ranita      |07:48:22 | 18-12-2026| news: semua artikel sudah dibaca
 --> [1]Ranita menjalankan: Quiz Anime
 --> [1]Ranita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Ranita      |08:05:58 | 17-12-2026| music: kedua misi sudah tercapai, stop
-[1]Ranita      |08:05:58 | 17-12-2026| mission music-listens-10: sudah diklaim
-[1]Ranita      |08:05:58 | 17-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ranita      |08:05:58 | 17-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ranita      |07:48:23 | 18-12-2026| music: kedua misi sudah tercapai, stop
+[1]Ranita      |07:48:24 | 18-12-2026| mission music-listens-10: sudah diklaim
+[1]Ranita      |07:48:24 | 18-12-2026| mission music-minutes-30: sudah diklaim
+[1]Ranita      |07:48:24 | 18-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Ranita menjalankan: Claim Missions
-[1]Ranita      |08:05:58 | 17-12-2026| mission music-listens-10: sudah diklaim
-[1]Ranita      |08:05:58 | 17-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ranita      |08:05:58 | 17-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ranita      |07:48:24 | 18-12-2026| mission music-listens-10: sudah diklaim
+[1]Ranita      |07:48:24 | 18-12-2026| mission music-minutes-30: sudah diklaim
+[1]Ranita      |07:48:24 | 18-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Ranita menjalankan: Check Eligibility
 
 --- eligibility [1]Ranita ---
-  @ranitasilviana | score=4560 rank=1097
-  tasks    [####################] 2/2
+  @ranitasilviana | score=4570 rank=1087
+  tasks    [#############-------] 2/3
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -49,17 +51,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Ranita menjalankan: Read Manga
-[1]Ranita      |08:06:00 | 17-12-2026| manga: 0/13 chapter belum completed
+[1]Ranita      |07:48:27 | 18-12-2026| manga: 0/13 chapter belum completed
 --> [1]Ranita menjalankan: Get Gift
-[1]Ranita      |08:06:02 | 17-12-2026| gift: 3/12 belum diterima
-[1]Ranita      |08:06:03 | 17-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ranita      |08:06:05 | 17-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ranita      |08:06:08 | 17-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranita      |07:48:29 | 18-12-2026| gift: 3/12 belum diterima
+[1]Ranita      |07:48:29 | 18-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranita      |07:48:32 | 18-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranita      |07:48:34 | 18-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Ranita menjalankan: Setup Profile
-[1]Ranita      |08:06:10 | 17-12-2026| profile: bio="https://x.com/ranitasilviana" fav=yuki rewardAt=1791685647
-[1]Ranita      |08:06:10 | 17-12-2026| profile: bonus sudah diklaim, skip
+[1]Ranita      |07:48:37 | 18-12-2026| profile: bio="https://x.com/ranitasilviana" fav=yuki rewardAt=1791685647
+[1]Ranita      |07:48:37 | 18-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Ranita menjalankan: Bind Wallet
-[1]Ranita      |08:06:11 | 17-12-2026| wallet: sudah terikat 4EmNRnerJN... (solana)
+[1]Ranita      |07:48:37 | 18-12-2026| wallet: sudah terikat 4EmNRnerJN... (solana)
 
 == RINGKASAN ==
-- Ranita: daily=claimed | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Ranita: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
