@@ -12,43 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Ranita =====
-[1]Ranita      |08:59:13 | 31-12-2026| login OK @ranitasilviana | score=5050 rank=879
-[1]Ranita      |08:59:13 | 31-12-2026| serverTime=2026-12-31T08:59:13.000Z local=2026-12-31T08:59:13.259Z
+[1]Ranita      |09:21:45 | 01-01-2027| login OK @ranitasilviana | score=5110 rank=857
+[1]Ranita      |09:21:45 | 01-01-2027| serverTime=2027-01-01T09:21:45.000Z local=2027-01-01T09:21:45.874Z
 --> [1]Ranita menjalankan: Claim Daily
-[1]Ranita      |08:59:14 | 31-12-2026| daily: OK +10 poin score=5060
---> [1]Ranita menjalankan: Auto All Tasks (5 pending)
-[1]Ranita      |08:59:16 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranitasilviana/status/2138560190131964358
-[1]Ranita      |08:59:16 | 31-12-2026| delay 10s...
-[1]Ranita      |08:59:27 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranitasilviana/status/2138560330211423056
-[1]Ranita      |08:59:27 | 31-12-2026| delay 10s...
-[1]Ranita      |08:59:39 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranitasilviana/status/2138560235146612871
-[1]Ranita      |08:59:39 | 31-12-2026| delay 10s...
-[1]Ranita      |08:59:50 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranitasilviana/status/2138560343646605826
-[1]Ranita      |08:59:50 | 31-12-2026| delay 10s...
-[1]Ranita      |09:00:02 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/ranitasilviana/status/2138560248565776954
-[1]Ranita      |09:00:02 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Ranita      |09:00:04 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/ranitasilviana/status/2138560478758469415
+[1]Ranita      |09:21:47 | 01-01-2027| daily: OK +10 poin score=5120
+--> [1]Ranita menjalankan: Auto All Tasks (2 pending)
+[1]Ranita      |09:21:49 | 01-01-2027| [1/2] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/ranitasilviana/status/2138928404401863217
+[1]Ranita      |09:21:49 | 01-01-2027| delay 10s...
+[1]Ranita      |09:22:00 | 01-01-2027| [2/2] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/ranitasilviana/status/2138928297613581559
+[1]Ranita      |09:22:00 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Ranita      |09:22:01 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/ranitasilviana/status/2138928153066220389
 --> [1]Ranita menjalankan: Watch Anime
-[1]Ranita      |09:00:04 | 31-12-2026| watch: semua video sudah completed
+[1]Ranita      |09:22:02 | 01-01-2027| watch: semua video sudah completed
 --> [1]Ranita menjalankan: Read Article
-[1]Ranita      |09:00:05 | 31-12-2026| news: 38/38 artikel selesai dibaca
-[1]Ranita      |09:00:06 | 31-12-2026| mint eligibility: {"userId":"1709541118529216512","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Ranita      |09:00:06 | 31-12-2026| news: semua artikel sudah dibaca
+[1]Ranita      |09:22:03 | 01-01-2027| news: 38/38 artikel selesai dibaca
+[1]Ranita      |09:22:04 | 01-01-2027| mint eligibility: {"userId":"1709541118529216512","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Ranita      |09:22:04 | 01-01-2027| news: semua artikel sudah dibaca
 --> [1]Ranita menjalankan: Quiz Anime
 --> [1]Ranita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Ranita      |09:00:07 | 31-12-2026| music: kedua misi sudah tercapai, stop
-[1]Ranita      |09:00:07 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Ranita      |09:00:07 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ranita      |09:00:07 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ranita      |09:22:05 | 01-01-2027| music: kedua misi sudah tercapai, stop
+[1]Ranita      |09:22:06 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Ranita      |09:22:06 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Ranita      |09:22:06 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Ranita menjalankan: Claim Missions
-[1]Ranita      |09:00:07 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Ranita      |09:00:07 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Ranita      |09:00:07 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Ranita      |09:22:06 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Ranita      |09:22:06 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Ranita      |09:22:06 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Ranita menjalankan: Check Eligibility
 
 --- eligibility [1]Ranita ---
-  @ranitasilviana | score=5050 rank=879
-  tasks    [##########----------] 5/10
+  @ranitasilviana | score=5110 rank=857
+  tasks    [#############-------] 4/6
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Ranita menjalankan: Read Manga
-[1]Ranita      |09:00:10 | 31-12-2026| manga: 0/13 chapter belum completed
+[1]Ranita      |09:22:09 | 01-01-2027| manga: 0/13 chapter belum completed
 --> [1]Ranita menjalankan: Get Gift
-[1]Ranita      |09:00:12 | 31-12-2026| gift: 3/12 belum diterima
-[1]Ranita      |09:00:12 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ranita      |09:00:15 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Ranita      |09:00:18 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranita      |09:22:11 | 01-01-2027| gift: 3/12 belum diterima
+[1]Ranita      |09:22:11 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranita      |09:22:14 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Ranita      |09:22:16 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Ranita menjalankan: Setup Profile
-[1]Ranita      |09:00:20 | 31-12-2026| profile: bio="https://x.com/ranitasilviana" fav=yuki rewardAt=1791685647
-[1]Ranita      |09:00:20 | 31-12-2026| profile: bonus sudah diklaim, skip
+[1]Ranita      |09:22:19 | 01-01-2027| profile: bio="https://x.com/ranitasilviana" fav=yuki rewardAt=1791685647
+[1]Ranita      |09:22:19 | 01-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Ranita menjalankan: Bind Wallet
-[1]Ranita      |09:00:21 | 31-12-2026| wallet: sudah terikat 4EmNRnerJN... (solana)
+[1]Ranita      |09:22:19 | 01-01-2027| wallet: sudah terikat 4EmNRnerJN... (solana)
 
 == RINGKASAN ==
-- Ranita: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Ranita: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
